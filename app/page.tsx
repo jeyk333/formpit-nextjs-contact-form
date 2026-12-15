@@ -1,4 +1,5 @@
 import ContactForm from "@/components/ContactForm";
+import ThemeToggle from "@/components/ThemeToggle";
 import { site } from "@/site.config";
 
 export default function Home() {
@@ -13,6 +14,7 @@ export default function Home() {
             <a href="#process">Process</a>
             <a href="#faq">FAQ</a>
             <a href="#contact" className="btn btn-small">Contact</a>
+            <ThemeToggle />
           </nav>
         </div>
       </header>

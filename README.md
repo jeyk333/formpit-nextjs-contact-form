@@ -25,7 +25,7 @@ npm run dev
 ## What's included
 
 - One config file (`site.config.ts`) for all the text, so you can make it yours without touching components
-- Light and dark mode that follow the visitor's system setting
+- Light and dark mode: follows the visitor's system setting, with a toggle in the header that remembers their choice
 - Responsive layout, keyboard focus styles, a skip link and reduced-motion support
 - A contact form with name, email, project type, budget and message
 - Sends with `fetch` and shows a thank-you state, no page reload
