@@ -2,7 +2,7 @@
   "name": "formpit-nextjs-contact-form",
   "version": "1.0.0",
   "private": true,
-  "description": "Next.js contact form starter. No API route, no backend: submissions go to Formpit.",
+  "description": "Next.js one-page freelancer site with a working contact form. No API route, no backend: messages go to Formpit.",
   "license": "MIT",
   "scripts": {
     "dev": "next dev",
@@ -10,6 +10,7 @@
     "start": "next start"
   },
   "dependencies": {
+    "geist": "^1.10.0",
     "next": "^16.5.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
